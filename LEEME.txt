@@ -1,0 +1,11 @@
+MIPRESUPUESTO | Publicación web
+
+1. Extrae el ZIP. Abre index.html con Chrome o Edge para revisar el diseño. Para comprobar el almacenamiento de cookies correctamente, usa el sitio publicado por HTTPS (el comportamiento de localStorage en archivos locales puede variar por navegador).
+2. Abre config.js con Bloc de notas. Escribe el nombre real del responsable y el correo oficial del equipo dentro de las comillas. No uses un correo de prueba o de terceros. El campo googlePlay puede permanecer vacío hasta que exista una ficha pública.
+3. Revisa los textos legales: confirma los 30 días de eliminación, el almacenamiento local de simulaciones, las versiones 1.0 y los datos/SDK/permisos reales. Retira las notas de borrador y expresiones de funciones previstas cuando todo esté implementado y verificado. Actualiza los textos en la app para que coincidan. El correo de solicitudes debe estar atendido y el equipo debe poder eliminar las cuentas de Authentication y los documentos de Firestore. La página no automatiza la eliminación.
+4. En GitHub crea un repositorio NUEVO y público llamado mipresupuesto-web (separado del código Android). Sube los 5 archivos .html, style.css, site.js, config.js y .nojekyll si es visible. No subas el ZIP ni claves de Firebase, credenciales, archivos de firma o datos de usuarios.
+5. En Settings > Pages, Source: Deploy from a branch, Branch: main, Folder: / (root). Save. Abre el enlace que muestre GitHub.
+6. Prueba los enlaces, el aviso de cookies (Aceptar, Rechazar, Configurar), reapertura desde el pie y el correo de eliminación. Comprueba en una ventana privada. Guarda las capturas para el informe.
+7. Usa las URL reales de privacidad.html y eliminar-cuenta.html en Play Console únicamente cuando la información y el canal de solicitudes sean definitivos y funcionales.
+
+Este paquete no incluye publicación real ni acceso a la cuenta de GitHub.
